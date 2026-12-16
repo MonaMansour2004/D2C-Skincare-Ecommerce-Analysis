@@ -3,8 +3,7 @@ Built an interactive Excel dashboard to analyze sales, repeat purchasing,
 product returns, and acquisition channels across six related tables in a
 synthetic skincare e-commerce dataset.
 
-**Explore the project:**
-
+**Explore the project:** [Excel workbook](D2C_Skincare_Ecommerce_Analysis.xlsx) · [Dashboard previews](#dashboard-preview) · [Key findings](#key-business-insights)
 - Analyzed **1,250 orders** totaling **₪1,300,021** in revenue, with an average order value of **₪1,040.02**.
 - Found that repeat customers accounted for approximately **92.4% of revenue**.
 - Identified Serum as the top category by revenue. Its product return rate was **3.70%**, compared with the overall product-level benchmark of **3.06%**.
